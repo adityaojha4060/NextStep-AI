@@ -1,0 +1,5 @@
+Sample Resume (Plain Text)
+Name: Sample Student
+Education: B.Tech Computer Science
+Skills: Python, SQL, Git
+Note: This .txt file is used to test unsupported file format handling in NextStep AI.

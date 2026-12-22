@@ -1,0 +1,36 @@
+# ==============================================================================
+# NextStep AI — .gitignore
+# ==============================================================================
+# Lists files and folders that Git should NOT upload to GitHub.
+# ==============================================================================
+
+# --- Virtual Environments (large, machine-specific) ---
+.venv/
+venv/
+env/
+
+# --- Python Cache & Compiled Files ---
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# --- Secrets & Local Configuration (never commit keys or passwords) ---
+.env
+.env.*
+*.secret
+
+# --- Privacy Protection: Personal Resumes & Generated Reports ---
+uploads/
+reports/*.pdf
+temp/
+*.tmp
+
+# --- OS & Editor Files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Streamlit Local Config/Secrets ---
+.streamlit/secrets.toml

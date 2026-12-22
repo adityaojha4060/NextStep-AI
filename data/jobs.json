@@ -1,0 +1,842 @@
+[
+  {
+    "job_id": "JOB-001",
+    "title": "Junior Python Developer",
+    "category": "Python Developer",
+    "description": "Build and maintain clean Python backend scripts, automation utilities, and web services while collaborating with senior engineers on testing and code reviews.",
+    "required_skills": [
+      "Python",
+      "Object-Oriented Programming",
+      "SQL",
+      "Git",
+      "REST APIs"
+    ],
+    "preferred_skills": [
+      "Flask",
+      "Django",
+      "pytest",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Communication",
+      "Teamwork",
+      "Attention to Detail"
+    ],
+    "education": "B.Tech/B.E., B.Sc., BCA, or MCA in Computer Science, IT, or a related field",
+    "experience_level": "Entry-Level (0–1 years)",
+    "responsibilities": [
+      "Write clean, modular, and well-documented Python code for internal and client-facing applications.",
+      "Integrate databases and REST APIs to support new product features.",
+      "Debug issues, write unit tests, and participate in peer code reviews."
+    ]
+  },
+  {
+    "job_id": "JOB-002",
+    "title": "Python Backend Developer Intern",
+    "category": "Backend Developer",
+    "description": "Assist the backend engineering team in developing fast, secure API endpoints using FastAPI or Django with relational databases.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "REST APIs",
+      "PostgreSQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Django",
+      "Authentication & JWT",
+      "Docker",
+      "Postman"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Collaboration",
+      "Curiosity & Learning Agility"
+    ],
+    "education": "Currently pursuing or recently completed B.Tech/B.E., BCA, or MCA in CS/IT",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Design and implement RESTful API routes and request validation schemas.",
+      "Write SQL queries and optimize basic database reads for PostgreSQL.",
+      "Test API endpoints using Postman and pytest before deployment."
+    ]
+  },
+  {
+    "job_id": "JOB-003",
+    "title": "Junior Java Developer",
+    "category": "Java Developer",
+    "description": "Develop reliable enterprise software services using Core Java, Object-Oriented design principles, and relational databases.",
+    "required_skills": [
+      "Java",
+      "Object-Oriented Programming",
+      "Data Structures & Algorithms",
+      "SQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Spring Boot",
+      "MySQL",
+      "Maven",
+      "JUnit"
+    ],
+    "soft_skills": [
+      "Analytical Thinking",
+      "Teamwork",
+      "Communication",
+      "Ownership"
+    ],
+    "education": "B.Tech/B.E., BCA, or MCA in Computer Science, Software Engineering, or IT",
+    "experience_level": "Fresher (0 years)",
+    "responsibilities": [
+      "Implement backend business logic and reusable modules using Core Java.",
+      "Fix defects, write JUnit test cases, and assist in application maintenance.",
+      "Collaborate with QA and senior developers during sprint planning and demos."
+    ]
+  },
+  {
+    "job_id": "JOB-004",
+    "title": "Java Spring Boot Trainee",
+    "category": "Java Developer",
+    "description": "Join a structured trainee program building REST APIs and microservice modules using Spring Boot, Maven, and MySQL.",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "REST APIs",
+      "MySQL",
+      "Maven"
+    ],
+    "preferred_skills": [
+      "JUnit",
+      "Microservices Basics",
+      "Docker",
+      "Git"
+    ],
+    "soft_skills": [
+      "Curiosity & Learning Agility",
+      "Collaboration",
+      "Time Management"
+    ],
+    "education": "B.Tech/B.E. or MCA in Computer Science, IT, or Electronics",
+    "experience_level": "Entry-Level (0–1 years)",
+    "responsibilities": [
+      "Build CRUD APIs and service layers using Spring Boot and Spring Data.",
+      "Connect backend services to MySQL and validate JSON payloads.",
+      "Document endpoints and maintain clean Git branch workflows."
+    ]
+  },
+  {
+    "job_id": "JOB-005",
+    "title": "Junior Web Developer",
+    "category": "Web Developer",
+    "description": "Create responsive, user-friendly websites for desktop and mobile browsers using core HTML, CSS, and JavaScript technologies.",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Responsive Design",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Bootstrap",
+      "Tailwind CSS",
+      "REST APIs",
+      "Web Accessibility"
+    ],
+    "soft_skills": [
+      "Attention to Detail",
+      "Communication",
+      "Teamwork"
+    ],
+    "education": "Any CS/IT degree, diploma, or equivalent web development coursework",
+    "experience_level": "Fresher (0 years)",
+    "responsibilities": [
+      "Convert layout mockups into clean, mobile-responsive web pages.",
+      "Add interactive forms, navigation menus, and validation with JavaScript.",
+      "Ensure cross-browser compatibility and fix minor UI layout bugs."
+    ]
+  },
+  {
+    "job_id": "JOB-006",
+    "title": "Frontend Developer Intern",
+    "category": "Frontend Developer",
+    "description": "Work with product designers and engineers to craft modern, accessible web interfaces using React, JavaScript, and Tailwind CSS.",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Responsive Design"
+    ],
+    "preferred_skills": [
+      "TypeScript",
+      "Tailwind CSS",
+      "State Management",
+      "Web Accessibility",
+      "Git"
+    ],
+    "soft_skills": [
+      "Attention to Detail",
+      "Collaboration",
+      "Adaptability"
+    ],
+    "education": "Currently pursuing or graduated in B.Tech/B.E., B.Sc., or BCA (CS/IT preferred)",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Build reusable UI components in React from Figma specifications.",
+      "Connect frontend components to REST APIs and handle loading/error states.",
+      "Improve page responsiveness and follow web accessibility best practices."
+    ]
+  },
+  {
+    "job_id": "JOB-007",
+    "title": "Junior React Frontend Developer",
+    "category": "Frontend Developer",
+    "description": "Develop dynamic single-page web applications using React, TypeScript, and modern state management patterns.",
+    "required_skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "HTML",
+      "CSS",
+      "State Management"
+    ],
+    "preferred_skills": [
+      "Next.js",
+      "Tailwind CSS",
+      "REST APIs",
+      "Git"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Communication",
+      "Time Management"
+    ],
+    "education": "B.Tech/B.E., B.Sc. Computer Science, BCA, or equivalent portfolio experience",
+    "experience_level": "Entry-Level (0–1 years)",
+    "responsibilities": [
+      "Maintain and expand React/TypeScript feature modules in a component library.",
+      "Manage client-side state cleanly and optimize unnecessary re-renders.",
+      "Collaborate with backend developers on API contract definitions."
+    ]
+  },
+  {
+    "job_id": "JOB-008",
+    "title": "Node.js Backend Developer",
+    "category": "Backend Developer",
+    "description": "Build scalable server-side APIs and authentication workflows using Node.js, Express.js, and MongoDB or PostgreSQL.",
+    "required_skills": [
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "MongoDB"
+    ],
+    "preferred_skills": [
+      "PostgreSQL",
+      "Authentication & JWT",
+      "Docker",
+      "Redis",
+      "Git"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Analytical Thinking",
+      "Ownership"
+    ],
+    "education": "B.Tech/B.E., B.Sc., BCA, or MCA in Computer Science or IT",
+    "experience_level": "Entry-Level (0–1 years)",
+    "responsibilities": [
+      "Develop modular Express.js routes, middleware, and error handlers.",
+      "Implement secure user authentication using JWT and password hashing.",
+      "Model database schemas and write integration checks using Postman."
+    ]
+  },
+  {
+    "job_id": "JOB-009",
+    "title": "Full Stack Developer (MERN)",
+    "category": "Full Stack Developer",
+    "description": "Contribute across both frontend and backend layers to deliver complete web features using MongoDB, Express.js, React, and Node.js.",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Git"
+    ],
+    "preferred_skills": [
+      "REST APIs",
+      "Authentication & JWT",
+      "Tailwind CSS",
+      "Docker"
+    ],
+    "soft_skills": [
+      "Adaptability",
+      "Problem Solving",
+      "Collaboration",
+      "Time Management"
+    ],
+    "education": "B.Tech/B.E., BCA, B.Sc. CS, or MCA with full-stack project portfolio",
+    "experience_level": "Entry-Level (0–1 years)",
+    "responsibilities": [
+      "Build end-to-end features spanning React UI, Express APIs, and MongoDB collections.",
+      "Manage version control, pull requests, and bug fixes across the stack.",
+      "Deploy and test small staging releases alongside senior engineers."
+    ]
+  },
+  {
+    "job_id": "JOB-010",
+    "title": "Full Stack Web Developer Intern",
+    "category": "Full Stack Developer",
+    "description": "Support rapid prototyping of internal web tools combining Python Flask/Django APIs with clean HTML, CSS, JavaScript, or React frontends.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "REST APIs"
+    ],
+    "preferred_skills": [
+      "Flask",
+      "Django",
+      "React",
+      "PostgreSQL",
+      "Git"
+    ],
+    "soft_skills": [
+      "Curiosity & Learning Agility",
+      "Teamwork",
+      "Communication"
+    ],
+    "education": "Students in final year or recent graduates in CS, IT, or Data Science",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Develop simple database-backed forms, dashboards, and REST endpoints.",
+      "Write clear setup documentation so teammates can run features locally.",
+      "Participate in weekly sprint reviews and incorporate UI feedback."
+    ]
+  },
+  {
+    "job_id": "JOB-011",
+    "title": "Junior Data Analyst",
+    "category": "Data Analyst",
+    "description": "Transform raw operational datasets into actionable business insights through SQL queries, Python notebooks, Excel reports, and interactive dashboards.",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Pandas",
+      "Data Cleaning",
+      "Data Visualization"
+    ],
+    "preferred_skills": [
+      "Power BI",
+      "Tableau",
+      "Statistics",
+      "Exploratory Data Analysis"
+    ],
+    "soft_skills": [
+      "Analytical Thinking",
+      "Attention to Detail",
+      "Presentation Skills",
+      "Communication"
+    ],
+    "education": "B.Tech/B.E., B.Sc., BCA, B.Com (Analytics), or MBA in relevant quantitative field",
+    "experience_level": "Entry-Level (0–1 years)",
+    "responsibilities": [
+      "Clean, validate, and summarize structured datasets using SQL and Pandas.",
+      "Build recurring KPI dashboards in Power BI, Tableau, or Excel.",
+      "Present clear visual trends and data-backed recommendations to stakeholders."
+    ]
+  },
+  {
+    "job_id": "JOB-012",
+    "title": "Business Intelligence Analyst Intern",
+    "category": "Data Analyst",
+    "description": "Assist analytics leads in designing executive dashboards, automating spreadsheet reports, and checking metric accuracy.",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Data Visualization",
+      "Statistics"
+    ],
+    "preferred_skills": [
+      "Tableau",
+      "Python",
+      "Data Cleaning",
+      "A/B Testing"
+    ],
+    "soft_skills": [
+      "Attention to Detail",
+      "Presentation Skills",
+      "Collaboration"
+    ],
+    "education": "Pursuing or completed degree in CS, Data Science, Statistics, Economics, or Business",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Maintain Power BI dashboards and validate underlying SQL source queries.",
+      "Automate weekly reporting workbooks using clean Excel formulas and pivot tables.",
+      "Flag anomalies or missing records before monthly reviews."
+    ]
+  },
+  {
+    "job_id": "JOB-013",
+    "title": "Machine Learning Intern",
+    "category": "Machine Learning Intern",
+    "description": "Explore supervised and unsupervised ML algorithms to build, evaluate, and iterate on prototype predictive models using Python and Scikit-learn.",
+    "required_skills": [
+      "Python",
+      "NumPy",
+      "Pandas",
+      "Scikit-learn",
+      "Machine Learning",
+      "Statistics"
+    ],
+    "preferred_skills": [
+      "Feature Engineering",
+      "Model Evaluation",
+      "Matplotlib",
+      "Jupyter Notebook",
+      "Git"
+    ],
+    "soft_skills": [
+      "Analytical Thinking",
+      "Curiosity & Learning Agility",
+      "Documentation Skills"
+    ],
+    "education": "Pursuing or completed B.Tech/B.E., B.Sc., or M.Sc. in CS, AI, Data Science, or Math",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Preprocess datasets, handle missing values, and engineer predictive features.",
+      "Train baseline classification and regression models using Scikit-learn.",
+      "Compare model metrics (accuracy, precision, recall, F1) and document experiments."
+    ]
+  },
+  {
+    "job_id": "JOB-014",
+    "title": "Junior Machine Learning Engineer",
+    "category": "Machine Learning Intern",
+    "description": "Move validated machine learning prototypes into clean, reproducible Python pipelines with automated evaluation and basic web demos.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-learn",
+      "Pandas",
+      "Feature Engineering",
+      "Model Evaluation",
+      "Git"
+    ],
+    "preferred_skills": [
+      "PyTorch",
+      "Docker",
+      "FastAPI",
+      "Streamlit",
+      "Deep Learning"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Analytical Thinking",
+      "Collaboration"
+    ],
+    "education": "B.Tech/B.E., M.Sc., or MCA in CS, AI/ML, or Data Science",
+    "experience_level": "Entry-Level (0–1 years)",
+    "responsibilities": [
+      "Build reproducible training and evaluation scripts with clear versioning.",
+      "Package trained models behind simple FastAPI endpoints or Streamlit demos.",
+      "Monitor model accuracy and investigate data drift or edge-case failures."
+    ]
+  },
+  {
+    "job_id": "JOB-015",
+    "title": "AI Intern",
+    "category": "AI Intern",
+    "description": "Research and prototype intelligent assistants, document analyzers, and LLM-powered workflows using open-source Python tools.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Natural Language Processing",
+      "Large Language Models",
+      "Prompt Engineering"
+    ],
+    "preferred_skills": [
+      "Hugging Face Transformers",
+      "Sentence Transformers",
+      "RAG Basics",
+      "Streamlit",
+      "PyTorch"
+    ],
+    "soft_skills": [
+      "Curiosity & Learning Agility",
+      "Critical Thinking",
+      "Documentation Skills",
+      "Teamwork"
+    ],
+    "education": "Pursuing or completed B.Tech/B.E., M.Sc., or BCA in CS, AI, or related STEM field",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Experiment with prompt templates and local/open-source LLM pipelines.",
+      "Build proof-of-concept AI demos in Streamlit for internal evaluation.",
+      "Evaluate output reliability, grounding, and safety edge cases."
+    ]
+  },
+  {
+    "job_id": "JOB-016",
+    "title": "NLP Engineer Intern",
+    "category": "AI Intern",
+    "description": "Work on text classification, entity extraction, and semantic similarity tasks using spaCy, Sentence Transformers, and Python.",
+    "required_skills": [
+      "Python",
+      "Natural Language Processing",
+      "spaCy",
+      "Scikit-learn",
+      "Pandas"
+    ],
+    "preferred_skills": [
+      "Sentence Transformers",
+      "Hugging Face Transformers",
+      "NLTK",
+      "Deep Learning",
+      "Model Evaluation"
+    ],
+    "soft_skills": [
+      "Analytical Thinking",
+      "Attention to Detail",
+      "Communication"
+    ],
+    "education": "B.Tech/B.E., M.Sc., or final-year student in CS, AI, or Computational Linguistics",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Clean and tokenize unstructured text datasets for downstream NLP tasks.",
+      "Compare keyword-matching baselines against embedding similarity models.",
+      "Summarize error analysis findings and suggest preprocessing improvements."
+    ]
+  },
+  {
+    "job_id": "JOB-017",
+    "title": "Generative AI Prompt Engineer Intern",
+    "category": "AI Intern",
+    "description": "Design, test, and refine structured prompts and lightweight retrieval workflows to improve the accuracy and helpfulness of AI applications.",
+    "required_skills": [
+      "Prompt Engineering",
+      "Large Language Models",
+      "Python",
+      "Natural Language Processing"
+    ],
+    "preferred_skills": [
+      "RAG Basics",
+      "Hugging Face Transformers",
+      "JSON",
+      "Streamlit",
+      "Technical Documentation"
+    ],
+    "soft_skills": [
+      "Critical Thinking",
+      "Communication",
+      "Attention to Detail",
+      "Curiosity & Learning Agility"
+    ],
+    "education": "Any bachelor's degree student or fresher with strong Python and AI project exposure",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Write structured system and user prompts and test them across edge cases.",
+      "Document failure modes such as hallucination, formatting errors, or missing citations.",
+      "Collaborate with developers to integrate validated prompts into Python apps."
+    ]
+  },
+  {
+    "job_id": "JOB-018",
+    "title": "Junior Cybersecurity Analyst",
+    "category": "Cybersecurity Analyst",
+    "description": "Monitor network and application alerts, assist in vulnerability assessments, and help protect internal systems against common security threats.",
+    "required_skills": [
+      "Network Security",
+      "Linux",
+      "TCP/IP",
+      "Vulnerability Assessment",
+      "SIEM Basics"
+    ],
+    "preferred_skills": [
+      "OWASP Top 10",
+      "Wireshark",
+      "Nmap",
+      "Incident Response",
+      "Firewalls & IDS/IPS"
+    ],
+    "soft_skills": [
+      "Critical Thinking",
+      "Attention to Detail",
+      "Documentation Skills",
+      "Problem Solving"
+    ],
+    "education": "B.Tech/B.E., B.Sc., or BCA in Cybersecurity, CS, IT, or Networking",
+    "experience_level": "Entry-Level (0–1 years)",
+    "responsibilities": [
+      "Triage security alerts and analyze basic packet or system logs.",
+      "Run scheduled vulnerability scans and help teams prioritize remediation.",
+      "Maintain incident tickets and concise post-incident documentation."
+    ]
+  },
+  {
+    "job_id": "JOB-019",
+    "title": "Information Security Intern",
+    "category": "Cybersecurity Analyst",
+    "description": "Support security engineers with web application security reviews, access control checks, and employee security awareness materials.",
+    "required_skills": [
+      "OWASP Top 10",
+      "Network Security",
+      "Linux",
+      "Cryptography Basics"
+    ],
+    "preferred_skills": [
+      "IAM Basics",
+      "Security Auditing",
+      "Threat Analysis",
+      "Bash",
+      "Python"
+    ],
+    "soft_skills": [
+      "Attention to Detail",
+      "Communication",
+      "Ownership",
+      "Curiosity & Learning Agility"
+    ],
+    "education": "Final-year student or graduate in Cybersecurity, CS, or IT",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Check staging web applications against the OWASP Top 10 checklist.",
+      "Audit user role permissions and document recommended least-privilege fixes.",
+      "Research newly disclosed CVEs relevant to the organization's tech stack."
+    ]
+  },
+  {
+    "job_id": "JOB-020",
+    "title": "Data Engineering Intern",
+    "category": "Data Engineering",
+    "description": "Help build reliable batch data pipelines that collect, transform, and load clean data into analytical warehouses.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL Pipelines",
+      "PostgreSQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Data Warehousing",
+      "Apache Spark",
+      "Airflow",
+      "Linux",
+      "AWS Basics"
+    ],
+    "soft_skills": [
+      "Analytical Thinking",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "education": "Pursuing or graduated in B.Tech/B.E. or M.Sc. in CS, IT, or Data Engineering",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Write Python and SQL scripts to ingest and transform CSV/JSON data sources.",
+      "Add automated data-quality checks for nulls, duplicates, and schema drift.",
+      "Monitor scheduled pipeline runs and document troubleshooting steps."
+    ]
+  },
+  {
+    "job_id": "JOB-021",
+    "title": "Junior Cloud Support Engineer",
+    "category": "Cloud & DevOps",
+    "description": "Assist developers and customers with basic cloud deployments, Linux server troubleshooting, monitoring dashboards, and access permissions.",
+    "required_skills": [
+      "Linux",
+      "AWS Basics",
+      "TCP/IP",
+      "Cloud Monitoring",
+      "System Troubleshooting"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "Azure Basics",
+      "Google Cloud Basics",
+      "Bash",
+      "IAM Basics"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Empathy",
+      "Problem Solving",
+      "Time Management"
+    ],
+    "education": "B.Tech/B.E., B.Sc., BCA, or MCA in IT, CS, or Electronics",
+    "experience_level": "Entry-Level (0–1 years)",
+    "responsibilities": [
+      "Troubleshoot cloud VM, networking, and storage configuration issues.",
+      "Review resource utilization logs and set up basic alert thresholds.",
+      "Document verified fixes clearly inside the internal knowledge base."
+    ]
+  },
+  {
+    "job_id": "JOB-022",
+    "title": "DevOps Intern",
+    "category": "Cloud & DevOps",
+    "description": "Learn modern build, containerization, and deployment practices by helping automate CI/CD workflows and local development environments.",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Bash"
+    ],
+    "preferred_skills": [
+      "GitHub Actions",
+      "Kubernetes Basics",
+      "Terraform Basics",
+      "AWS Basics",
+      "Python"
+    ],
+    "soft_skills": [
+      "Collaboration",
+      "Curiosity & Learning Agility",
+      "Ownership"
+    ],
+    "education": "Currently pursuing or completed B.Tech/B.E. or BCA in CS/IT",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Write Dockerfiles to standardize local and testing environments.",
+      "Configure simple GitHub Actions workflows for linting and pytest runs.",
+      "Assist engineers with deployment scripts and service health checks."
+    ]
+  },
+  {
+    "job_id": "JOB-023",
+    "title": "QA Automation Intern",
+    "category": "Quality Assurance",
+    "description": "Design structured test plans, reproduce software bugs, and automate core regression checks for web apps and REST APIs.",
+    "required_skills": [
+      "Manual Testing",
+      "Test Case Design",
+      "Bug Tracking",
+      "Postman",
+      "API Testing"
+    ],
+    "preferred_skills": [
+      "Selenium",
+      "Playwright",
+      "pytest",
+      "Python",
+      "Jira"
+    ],
+    "soft_skills": [
+      "Attention to Detail",
+      "Communication",
+      "Critical Thinking"
+    ],
+    "education": "B.Tech/B.E., B.Sc., BCA, or MCA in Computer Science or IT",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Write clear manual test cases covering happy paths and edge cases.",
+      "Log reproducible bug reports with screenshots and steps in Jira.",
+      "Convert repetitive regression tests into automated Selenium or pytest scripts."
+    ]
+  },
+  {
+    "job_id": "JOB-024",
+    "title": "Android Developer Intern",
+    "category": "Mobile Development",
+    "description": "Help build clean, responsive native Android applications using Kotlin, Material Design, and RESTful backend integrations.",
+    "required_skills": [
+      "Kotlin",
+      "Android Studio",
+      "Mobile UI Design",
+      "REST APIs",
+      "JSON Parsing",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Java",
+      "Material Design",
+      "Firebase",
+      "Unit Testing"
+    ],
+    "soft_skills": [
+      "Teamwork",
+      "Attention to Detail",
+      "Problem Solving"
+    ],
+    "education": "Pursuing or completed B.Tech/B.E., BCA, or MCA in CS/IT",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Implement Android screens following Material Design guidelines.",
+      "Consume JSON REST APIs and handle offline/error states cleanly.",
+      "Test layouts across multiple emulator screen sizes and fix crashes."
+    ]
+  },
+  {
+    "job_id": "JOB-025",
+    "title": "UI/UX Design Intern",
+    "category": "UI/UX Design",
+    "description": "Collaborate with developers and product leads to research student needs, sketch wireframes, and craft interactive prototypes in Figma.",
+    "required_skills": [
+      "Figma",
+      "Wireframing",
+      "Prototyping",
+      "User Research",
+      "Typography & Layout"
+    ],
+    "preferred_skills": [
+      "Design Systems",
+      "Usability Testing",
+      "HTML",
+      "CSS",
+      "Web Accessibility"
+    ],
+    "soft_skills": [
+      "Empathy",
+      "Communication",
+      "Collaboration",
+      "Attention to Detail"
+    ],
+    "education": "Bachelor's in Design, CS, IT, or HCI with a beginner UI/UX portfolio",
+    "experience_level": "Internship (0 years)",
+    "responsibilities": [
+      "Create low-fidelity wireframes and clickable Figma prototypes for new features.",
+      "Conduct quick usability walkthroughs and capture actionable feedback.",
+      "Maintain consistent spacing, color contrast, and reusable components."
+    ]
+  },
+  {
+    "job_id": "JOB-026",
+    "title": "Junior Technical Support Engineer",
+    "category": "Technical Support",
+    "description": "Diagnose software and configuration issues for end users, verify bugs using SQL and logs, and escalate complex defects with clean documentation.",
+    "required_skills": [
+      "System Troubleshooting",
+      "Ticketing Systems",
+      "Technical Documentation",
+      "SQL",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "TCP/IP",
+      "Python",
+      "Postman",
+      "Agile/Scrum"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Empathy",
+      "Problem Solving",
+      "Time Management"
+    ],
+    "education": "B.Tech/B.E., B.Sc., BCA, or Diploma in CS, IT, or related field",
+    "experience_level": "Fresher (0 years)",
+    "responsibilities": [
+      "Respond to user support tickets promptly and guide users through clear steps.",
+      "Run read-only SQL checks and inspect basic logs to pinpoint root causes.",
+      "Update troubleshooting guides so recurring questions are resolved faster."
+    ]
+  }
+]

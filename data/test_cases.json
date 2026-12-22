@@ -1,0 +1,362 @@
+[
+  {
+    "case_id": "CAND-001",
+    "label": "Synthetic Profile — Python Backend Student",
+    "summary": "Final-year CS student focused on Python backend development, REST APIs, SQL databases, and unit testing with pytest.",
+    "education": "B.Tech Computer Science (Final Year)",
+    "experience_level": "Fresher (0 years)",
+    "technical_skills": [
+      "Python",
+      "Object-Oriented Programming",
+      "FastAPI",
+      "REST APIs",
+      "PostgreSQL",
+      "SQL",
+      "Git",
+      "pytest"
+    ],
+    "soft_skills": [
+      "Problem Solving",
+      "Teamwork",
+      "Communication"
+    ],
+    "expected_top_job_ids": [
+      "JOB-001",
+      "JOB-002"
+    ],
+    "expected_top_categories": [
+      "Python Developer",
+      "Backend Developer"
+    ],
+    "expected_missing_skills_note": "Adding Docker and Authentication & JWT would strengthen backend readiness."
+  },
+  {
+    "case_id": "CAND-002",
+    "label": "Synthetic Profile — Java Spring Boot Fresher",
+    "summary": "Recent graduate who built an academic e-commerce REST service using Java, Spring Boot, Maven, and MySQL.",
+    "education": "B.E. Information Technology",
+    "experience_level": "Fresher (0 years)",
+    "technical_skills": [
+      "Java",
+      "Object-Oriented Programming",
+      "Data Structures & Algorithms",
+      "Spring Boot",
+      "REST APIs",
+      "MySQL",
+      "SQL",
+      "Maven",
+      "Git"
+    ],
+    "soft_skills": [
+      "Analytical Thinking",
+      "Ownership",
+      "Teamwork"
+    ],
+    "expected_top_job_ids": [
+      "JOB-003",
+      "JOB-004"
+    ],
+    "expected_top_categories": [
+      "Java Developer"
+    ],
+    "expected_missing_skills_note": "JUnit and Microservices Basics are valuable preferred skills to learn next."
+  },
+  {
+    "case_id": "CAND-003",
+    "label": "Synthetic Profile — React Frontend Student",
+    "summary": "Undergraduate student specializing in responsive websites and React single-page apps with Tailwind CSS and TypeScript.",
+    "education": "BCA (Final Year)",
+    "experience_level": "Internship (0 years)",
+    "technical_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "Responsive Design",
+      "State Management",
+      "Git"
+    ],
+    "soft_skills": [
+      "Attention to Detail",
+      "Collaboration",
+      "Adaptability"
+    ],
+    "expected_top_job_ids": [
+      "JOB-006",
+      "JOB-007",
+      "JOB-005"
+    ],
+    "expected_top_categories": [
+      "Frontend Developer",
+      "Web Developer"
+    ],
+    "expected_missing_skills_note": "Web Accessibility and Next.js are strong next-step additions."
+  },
+  {
+    "case_id": "CAND-004",
+    "label": "Synthetic Profile — MERN Full Stack Graduate",
+    "summary": "Fresher with two portfolio web apps built using MongoDB, Express.js, React, Node.js, and JWT login flows.",
+    "education": "MCA",
+    "experience_level": "Entry-Level (0–1 years)",
+    "technical_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "REST APIs",
+      "Authentication & JWT",
+      "Git"
+    ],
+    "soft_skills": [
+      "Adaptability",
+      "Problem Solving",
+      "Collaboration"
+    ],
+    "expected_top_job_ids": [
+      "JOB-009",
+      "JOB-008"
+    ],
+    "expected_top_categories": [
+      "Full Stack Developer",
+      "Backend Developer"
+    ],
+    "expected_missing_skills_note": "Docker and PostgreSQL would broaden backend and DevOps compatibility."
+  },
+  {
+    "case_id": "CAND-005",
+    "label": "Synthetic Profile — Data Analytics Student",
+    "summary": "Graduate skilled in SQL queries, Excel pivot reporting, Python Pandas cleaning, and Power BI dashboard design.",
+    "education": "B.Sc. Data Science",
+    "experience_level": "Fresher (0 years)",
+    "technical_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Pandas",
+      "Data Cleaning",
+      "Data Visualization",
+      "Power BI",
+      "Statistics"
+    ],
+    "soft_skills": [
+      "Analytical Thinking",
+      "Presentation Skills",
+      "Attention to Detail",
+      "Communication"
+    ],
+    "expected_top_job_ids": [
+      "JOB-011",
+      "JOB-012"
+    ],
+    "expected_top_categories": [
+      "Data Analyst"
+    ],
+    "expected_missing_skills_note": "Tableau and A/B Testing are helpful preferred skills for broader BI roles."
+  },
+  {
+    "case_id": "CAND-006",
+    "label": "Synthetic Profile — Machine Learning Student",
+    "summary": "Student who trained classification models in Scikit-learn using NumPy, Pandas, and Jupyter Notebook for a capstone project.",
+    "education": "B.Tech AI & Data Science (Final Year)",
+    "experience_level": "Internship (0 years)",
+    "technical_skills": [
+      "Python",
+      "NumPy",
+      "Pandas",
+      "Scikit-learn",
+      "Machine Learning",
+      "Feature Engineering",
+      "Model Evaluation",
+      "Statistics",
+      "Jupyter Notebook"
+    ],
+    "soft_skills": [
+      "Analytical Thinking",
+      "Curiosity & Learning Agility",
+      "Documentation Skills"
+    ],
+    "expected_top_job_ids": [
+      "JOB-013",
+      "JOB-014"
+    ],
+    "expected_top_categories": [
+      "Machine Learning Intern"
+    ],
+    "expected_missing_skills_note": "Learning PyTorch, FastAPI, and Docker helps bridge internships to junior ML engineering roles."
+  },
+  {
+    "case_id": "CAND-007",
+    "label": "Synthetic Profile — Generative AI & NLP Student",
+    "summary": "CS student building local NLP and resume-matching demos with spaCy, Sentence Transformers, Streamlit, and prompt engineering.",
+    "education": "B.Tech Computer Science (Final Year)",
+    "experience_level": "Internship (0 years)",
+    "technical_skills": [
+      "Python",
+      "Natural Language Processing",
+      "spaCy",
+      "Sentence Transformers",
+      "Large Language Models",
+      "Prompt Engineering",
+      "Machine Learning",
+      "Streamlit",
+      "Scikit-learn"
+    ],
+    "soft_skills": [
+      "Critical Thinking",
+      "Curiosity & Learning Agility",
+      "Documentation Skills"
+    ],
+    "expected_top_job_ids": [
+      "JOB-015",
+      "JOB-016",
+      "JOB-017"
+    ],
+    "expected_top_categories": [
+      "AI Intern"
+    ],
+    "expected_missing_skills_note": "RAG Basics and Hugging Face Transformers are key next steps for AI engineering."
+  },
+  {
+    "case_id": "CAND-008",
+    "label": "Synthetic Profile — Cybersecurity Student",
+    "summary": "Cybersecurity learner experienced with Linux, TCP/IP networking, Wireshark packet captures, Nmap scanning, and OWASP Top 10 labs.",
+    "education": "B.Tech Cybersecurity",
+    "experience_level": "Entry-Level (0–1 years)",
+    "technical_skills": [
+      "Network Security",
+      "Linux",
+      "TCP/IP",
+      "Vulnerability Assessment",
+      "SIEM Basics",
+      "OWASP Top 10",
+      "Wireshark",
+      "Nmap"
+    ],
+    "soft_skills": [
+      "Critical Thinking",
+      "Attention to Detail",
+      "Documentation Skills"
+    ],
+    "expected_top_job_ids": [
+      "JOB-018",
+      "JOB-019"
+    ],
+    "expected_top_categories": [
+      "Cybersecurity Analyst"
+    ],
+    "expected_missing_skills_note": "Incident Response and IAM Basics would strengthen security operations readiness."
+  },
+  {
+    "case_id": "CAND-009",
+    "label": "Synthetic Profile — DevOps & Cloud Learner",
+    "summary": "Fresher practicing Linux administration, Docker containers, GitHub Actions CI/CD pipelines, and basic AWS deployment labs.",
+    "education": "B.Tech Information Technology",
+    "experience_level": "Entry-Level (0–1 years)",
+    "technical_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "GitHub Actions",
+      "Bash",
+      "AWS Basics",
+      "Cloud Monitoring"
+    ],
+    "soft_skills": [
+      "Collaboration",
+      "Problem Solving",
+      "Ownership"
+    ],
+    "expected_top_job_ids": [
+      "JOB-022",
+      "JOB-021"
+    ],
+    "expected_top_categories": [
+      "Cloud & DevOps"
+    ],
+    "expected_missing_skills_note": "Kubernetes Basics and Terraform Basics are good intermediate targets."
+  },
+  {
+    "case_id": "CAND-010",
+    "label": "Synthetic Profile — QA Testing Student",
+    "summary": "Graduate focused on software quality, manual test case writing, Jira bug tracking, and REST API testing in Postman.",
+    "education": "BCA",
+    "experience_level": "Internship (0 years)",
+    "technical_skills": [
+      "Manual Testing",
+      "Test Case Design",
+      "Bug Tracking",
+      "Postman",
+      "API Testing",
+      "Jira",
+      "Python"
+    ],
+    "soft_skills": [
+      "Attention to Detail",
+      "Communication",
+      "Critical Thinking"
+    ],
+    "expected_top_job_ids": [
+      "JOB-023"
+    ],
+    "expected_top_categories": [
+      "Quality Assurance"
+    ],
+    "expected_missing_skills_note": "Adding Selenium or Playwright plus pytest opens automation roles."
+  },
+  {
+    "case_id": "CAND-011",
+    "label": "Synthetic Profile — Android Mobile Student",
+    "summary": "Student developing small campus utility Android apps in Kotlin and Android Studio consuming JSON REST APIs.",
+    "education": "B.Tech Computer Science (3rd Year)",
+    "experience_level": "Internship (0 years)",
+    "technical_skills": [
+      "Kotlin",
+      "Android Studio",
+      "Mobile UI Design",
+      "REST APIs",
+      "JSON Parsing",
+      "Git"
+    ],
+    "soft_skills": [
+      "Teamwork",
+      "Problem Solving",
+      "Attention to Detail"
+    ],
+    "expected_top_job_ids": [
+      "JOB-024"
+    ],
+    "expected_top_categories": [
+      "Mobile Development"
+    ],
+    "expected_missing_skills_note": "Firebase and Unit Testing would make the mobile portfolio stronger."
+  },
+  {
+    "case_id": "CAND-012",
+    "label": "Synthetic Profile — Beginner Minimal Skills (Edge Case)",
+    "summary": "First-year student just starting out with basic HTML, CSS, and strong soft skills, used to test partial matching and skill-gap recommendations.",
+    "education": "B.Sc. Computer Science (1st Year)",
+    "experience_level": "Fresher (0 years)",
+    "technical_skills": [
+      "HTML",
+      "CSS"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Curiosity & Learning Agility"
+    ],
+    "expected_top_job_ids": [
+      "JOB-005"
+    ],
+    "expected_top_categories": [
+      "Web Developer"
+    ],
+    "expected_missing_skills_note": "Missing JavaScript, Responsive Design, and Git — good test case for beginner roadmaps."
+  }
+]

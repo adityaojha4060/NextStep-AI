@@ -1,0 +1,31 @@
+# ==============================================================================
+# NextStep AI — Python Dependencies (requirements.txt)
+# ==============================================================================
+# Lightweight, free, locally runnable packages genuinely used by NextStep AI.
+# Tested with Python 3.11 on Windows inside a virtual environment (.venv).
+#
+# Install with:
+#     pip install -r requirements.txt
+#
+# Note: NumPy and Pandas are installed automatically as dependencies of
+# Streamlit and PyMuPDF, so no separate version cap is needed here.
+# ==============================================================================
+
+# --- Web Application Interface ---
+streamlit>=1.36.0
+
+# --- Resume Parsing (PDF & DOCX) ---
+PyMuPDF>=1.24.0             # PDF text extraction (imported as: pymupdf)
+python-docx>=1.1.0         # Word (.docx) resume reading
+
+# --- Local Generative AI (Ollama Client) ---
+ollama>=0.3.0              # Connects strictly to local Ollama (localhost / 127.0.0.1)
+
+# --- Interactive Dashboard Visualizations ---
+plotly>=5.22.0             # Interactive Plotly charts
+
+# --- Downloadable PDF Report Generation ---
+reportlab>=4.2.0           # In-memory PDF career report generation
+
+# --- Development & Automated Testing ---
+pytest>=8.0.0              # Unit, integration, navigation, and privacy tests
